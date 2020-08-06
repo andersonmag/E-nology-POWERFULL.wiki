@@ -1,3 +1,4 @@
 Diagrama de Classes
 
-![UML](https://user-images.githubusercontent.com/48254551/82090881-c2910480-96cc-11ea-84dd-97db007a5911.png)
+![UML_N](https://user-images.githubusercontent.com/48254551/89539824-a041eb00-d7d2-11ea-851b-3c4f80470872.png)
+
