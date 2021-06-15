@@ -1,4 +1,4 @@
-Diagrama de Classes
+<h3 align="center">Diagrama de Classes</h3>
 
-![UML_N](https://user-images.githubusercontent.com/48254551/89539824-a041eb00-d7d2-11ea-851b-3c4f80470872.png)
+![UML-4](https://user-images.githubusercontent.com/48254551/122123390-4f444f80-ce04-11eb-8d29-39de71932381.png)
 
